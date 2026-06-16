@@ -1,0 +1,6 @@
+relative_path	included_in_repository	reason
+results/koges_prism_copd_trajectory_v1_0_0/1_prepare_spirometric_trajectories/aggregate/figure1_flow_counts_source.tsv	no	Generated aggregate output; not included by default.
+results/koges_prism_copd_trajectory_v1_0_0/1_prepare_spirometric_trajectories/private/trajectory_analysis_data_private.rds	no	Participant-level local intermediate; must not be released.
+results/koges_prism_copd_trajectory_v1_0_0/2_descriptive_tables_and_models/table3_baseline_characteristics_by_trajectory.tsv	no	Generated manuscript table; not included by default.
+results/koges_prism_copd_trajectory_v1_0_0/3_figures_and_manifests/figures/Figure2_individual_longitudinal_trajectories.pdf	no	Generated figure; not included by default.
+results/koges_prism_copd_trajectory_v1_0_0/3_figures_and_manifests/figures/Figure3_population_distribution_across_examinations.pdf	no	Generated figure; not included by default.

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: "KoGES PRISm-COPD longitudinal spirometric trajectory analysis code"
+message: "If you use this code, please cite the archived Zenodo release and the associated article."
+type: software
+authors:
+  - family-names: "Roh"
+    given-names: "Sanghyun"
+    affiliation: "Department of Medical Science, Soonchunhyang University, Republic of Korea"
+version: "1.0.0"
+date-released: "2026-06-16"
+license: "MIT"
+keywords:
+  - KoGES
+  - PRISm
+  - COPD
+  - spirometry
+  - longitudinal trajectory
+  - Korean cohort
+  - R
+abstract: "Path-anonymized R analysis workflow for rule-based longitudinal spirometric trajectory analyses from normal baseline spirometry to PRISm or COPD in the KoGES Ansan-Ansung cohort."
+preferred-citation:
+  type: article
+  title: "Longitudinal Spirometric Trajectory from Normal Lung Function to PRISm and COPD in a Population-Based Korean Cohort"
+  authors:
+    - family-names: "Kang"
+      given-names: "Sun Young"
+    - family-names: "Roh"
+      given-names: "Sanghyun"
+    - family-names: "Yeo"
+      given-names: "In Hwan"
+    - family-names: "Ko"
+      given-names: "Young Kyung"
+    - family-names: "Oh"
+      given-names: "Jee Youn"
+    - family-names: "Gim"
+      given-names: "Jeong-An"
+  journal: "International Journal of Chronic Obstructive Pulmonary Disease"
+  year: 2026
+  volume: "21"
+  doi: "10.2147/COPD.S595625"

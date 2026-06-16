@@ -1,0 +1,5 @@
+Trajectory_group	Article_label	Rule
+NN	Normal maintainers / Normal to Normal	Baseline class is Normal and all seven examinations are Normal.
+NP	PRISm trajectory group / Normal to PRISm	Baseline class is Normal, final examination is PRISm, first PRISm occurs after baseline, all earlier examinations are Normal, and all examinations from first PRISm to final remain PRISm without COPD.
+NC	COPD trajectory group / Normal to COPD	Baseline class is Normal, final examination is COPD, first COPD occurs after baseline, all examinations before first COPD are Normal or PRISm, and all examinations from first COPD to final remain COPD.
+Excluded	Non-target or non-monotone trajectory	Baseline PRISm/COPD, reversion to Normal, oscillating PRISm/COPD classifications, missing class, or non-monotone patterns are not assigned to NN/NP/NC.

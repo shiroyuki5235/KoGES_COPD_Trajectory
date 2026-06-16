@@ -1,0 +1,32 @@
+{
+  "title": "KoGES PRISm-COPD longitudinal spirometric trajectory analysis code",
+  "upload_type": "software",
+  "publication_date": "2026-06-16",
+  "creators": [
+    {
+      "name": "Roh, Sanghyun",
+      "affiliation": "Department of Medical Science, Soonchunhyang University, Republic of Korea"
+    }
+  ],
+  "description": "Path-anonymized R analysis code for KoGES PRISm-COPD longitudinal spirometric trajectory analyses, including AS01-AS07 spirometric classification, rule-based Normal-to-Normal, Normal-to-PRISm, and Normal-to-COPD trajectory construction, descriptive baseline comparisons, logistic regression, and article-style figures.",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "keywords": [
+    "KoGES",
+    "PRISm",
+    "COPD",
+    "spirometry",
+    "longitudinal trajectory",
+    "Korean cohort",
+    "R"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.2147/COPD.S595625",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

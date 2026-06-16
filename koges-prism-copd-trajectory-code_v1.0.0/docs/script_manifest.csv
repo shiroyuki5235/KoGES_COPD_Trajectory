@@ -1,0 +1,4 @@
+script,order,purpose,primary_inputs,primary_outputs,participant_level_output
+R/01_prepare_spirometric_trajectories.R,1,"Construct AS01-AS07 spirometric classes and rule-based target trajectories","data/ASAS01to10_Processed.txt.gz","aggregate flow/table sources and private trajectory_analysis_data_private.rds",yes
+R/02_make_descriptive_tables_and_models.R,2,"Generate Table 3-style baseline summaries and Table 4-style logistic regression","results/.../trajectory_analysis_data_private.rds","table3_baseline_characteristics_by_trajectory.tsv; table4_multivariable_logistic_regression_NC_vs_NN.tsv",aggregate tables only
+R/03_make_figures_and_release_manifests.R,3,"Generate article-style figures and local output manifest","results/.../trajectory_analysis_data_private.rds","Figure2/Figure3 PDF and 1200-dpi PNG; generated_output_manifest.tsv",figure source may encode individual trajectories

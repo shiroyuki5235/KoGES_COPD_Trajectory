@@ -1,0 +1,8 @@
+Wave	Examination	FEV1_percent_predicted_column	FEV1_percent_predicted_fallback	FEV1_FVC_ratio_column	Classification_note
+1	Baseline	AS01_SPFEVPP		AS01_SPFEV_FVCP	Normal: FEV1>=80 and FEV1/FVC>=70; PRISm: FEV1<80 and FEV1/FVC>=70; COPD: FEV1/FVC<70
+2	Examination 2	AS02_SPFEVPP		AS02_SPFEV_FVCP	Same thresholds
+3	Examination 3	AS03_SPFEVPP		AS03_SPFEV_FVCP	Same thresholds
+4	Examination 4	AS04_SP1_3	AS04_SP2_3	AS04_SP3_1	Same thresholds; fallback retained for local variable-dictionary differences
+5	Examination 5	AS05_SP1_3	AS05_SP2_3	AS05_SP3_1	Same thresholds; fallback retained for local variable-dictionary differences
+6	Examination 6	AS06_SP1_3	AS06_SP2_3	AS06_SP3_1	Same thresholds; fallback retained for local variable-dictionary differences
+7	Examination 7	AS07_SP1_3	AS07_SP2_3	AS07_SP3_1	Same thresholds; fallback retained for local variable-dictionary differences

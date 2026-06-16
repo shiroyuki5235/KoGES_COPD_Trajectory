@@ -1,0 +1,1 @@
+The path-anonymized R analysis code used to construct the longitudinal spirometric trajectory workflow is available in the GitHub/Zenodo archived release: [repository title], version 1.0.0, DOI: [Zenodo DOI to be inserted after release]. Raw KoGES participant-level data are not redistributed with the code and remain subject to KoGES/KDCA data-use policies.

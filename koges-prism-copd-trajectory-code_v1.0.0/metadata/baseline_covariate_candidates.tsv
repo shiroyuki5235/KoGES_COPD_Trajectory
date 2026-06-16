@@ -1,0 +1,23 @@
+Analysis_variable	Primary_candidates	Comment
+age	AS01_AGE; AGE	Baseline age in years.
+sex	AS01_SEX; SEX	Converted to Male/Female when possible.
+height	AS01_HEIGHT	Used to derive BMI.
+weight	AS01_WEIGHT	Used to derive BMI.
+waist_circumference	AS01_WAIST1; AS01_WAIST2; AS01_WAIST3	Mean of available baseline waist measurements.
+hip_circumference	AS01_HIP1; AS01_HIP2; AS01_HIP3	Mean of available baseline hip measurements.
+fasting_glucose	AS01_GLU0_TR; AS01_GLU0	Baseline fasting glucose.
+glucose_1h_ogtt	AS01_GLU60_TR; AS01_GLU60	Baseline 1-hour OGTT glucose.
+glucose_2h_ogtt	AS01_GLU120_TR; AS01_GLU120	Baseline 2-hour OGTT glucose.
+triglyceride	AS01_TG; AS01_TRIG; TG; TRIG	Candidate names may need local dictionary adjustment.
+hdl_cholesterol	AS01_HDL; AS01_HDL_TR; HDL	Candidate names may need local dictionary adjustment.
+ast	AS01_AST_TR; AS01_AST	Baseline AST.
+alt	AS01_ALT_TR; AS01_ALT	Baseline ALT.
+systolic_bp	AS01_BPSIT1LS; AS01_BPSIT1RS	Mean of left/right systolic values when available.
+diastolic_bp	AS01_BPSIT1LD; AS01_BPSIT1RD	Mean of left/right diastolic values when available.
+hypertension	AS01_PDHT	Binary disease history candidate.
+diabetes_mellitus	AS01_PDDM	Binary disease history candidate.
+cardiovascular_disease	AS01_PDMI; AS01_PDCH; AS01_PDCD	Candidate disease-history variables; local harmonization may be needed.
+current_drinker	AS01_DRINK	Converted to binary using common KoGES coding assumptions.
+current_smoker	AS01_SMOKEA; AS01_SMOKE	Current smoking defined as codes 2/3 for AS01-style coding in this public script.
+pack_years	AS01_PACKYR	Baseline pack-years.
+baseline_medication_history	AS01_DRUG	Used for medication-free restriction when KOGES_REQUIRE_MEDICATION_FREE=TRUE.
